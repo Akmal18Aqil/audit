@@ -1,7 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # 📊 RAB & Proposal Auditor Analyzer (AI-Powered)
 
 Sebuah aplikasi cerdas berbasis **Artificial Intelligence (Google Gemini)** yang dirancang untuk menjadi asisten Auditor, Procurement Manager, atau Analis Keuangan. Aplikasi ini mampu membaca, mengevaluasi, dan mengaudit Rencana Anggaran Biaya (RAB) serta Proposal Proyek secara otomatis untuk mendeteksi *markup*, inefisiensi, biaya tersembunyi, dan *red flags*.
